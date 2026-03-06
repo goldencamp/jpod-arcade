@@ -1,0 +1,32 @@
+# Build directories
+build/
+
+# ESP-IDF specific
+sdkconfig.old
+sdkconfig
+dependencies.lock
+managed_components/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+.cache/
